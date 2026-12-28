@@ -1,0 +1,21 @@
+﻿{
+  "editor.tabSize": 4,
+  "editor.insertSpaces": false,
+  "editor.formatOnSave": true,
+  "[gdscript]": {
+    "editor.defaultFormatter": "geequlim.godot-tools"
+  },
+  "files.exclude": {
+    "**/.godot": true,
+    "**/__pycache__": true
+  },
+  "files.associations": {
+    "*.gd": "gdscript",
+    "*.tscn": "godot-scene",
+    "*.tres": "godot-resource",
+    "*.gdshader": "godot-shader"
+  },
+  "editor.bracketPairColorization.enabled": true,
+  "editor.guides.bracketPairs": true,
+  "git.autofetch": true
+}
