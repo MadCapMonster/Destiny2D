@@ -1,0 +1,9 @@
+[gd_resource type="Resource" script_class="BaseMovementSettings" load_steps=2 format=3 uid="uid://crn31vsnt4j"]
+
+[ext_resource type="Script" uid="uid://xq1vihiqi8tj" path="res://core/blueprints/base_movement_settings.gd" id="1_kr1ta"]
+
+[resource]
+script = ExtResource("1_kr1ta")
+gravity_multiplier = 1
+slide_force = 600.0
+metadata/_custom_type_script = "uid://xq1vihiqi8tj"
