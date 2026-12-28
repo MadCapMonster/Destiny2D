@@ -1,18 +1,18 @@
-[gd_scene load_steps=5 format=3 uid="uid://bxoeih0jwprog"]
+[gd_scene format=3 uid="uid://bxoeih0jwprog"]
 
 [ext_resource type="Script" uid="uid://dlc0qig5iip11" path="res://core/main/main.gd" id="1_80q8g"]
 [ext_resource type="Resource" uid="uid://dm14rweljtxvv" path="res://game/levels/resources/transporters/level01/level_1_e1.tres" id="2_5pmy8"]
 [ext_resource type="PackedScene" uid="uid://3ki3w2amel8k" path="res://game/entities/player/Player.tscn" id="2_d4810"]
 [ext_resource type="Script" uid="uid://bkop5mhgc0y1e" path="res://core/main/main_camera.gd" id="2_w6lgr"]
 
-[node name="Main" type="Node"]
+[node name="Main" type="Node" unique_id=224262238]
 script = ExtResource("1_80q8g")
 starting_level = ExtResource("2_5pmy8")
 
-[node name="ActiveLevel" type="Node2D" parent="." groups=["level_container"]]
+[node name="ActiveLevel" type="Node2D" parent="." unique_id=2080117925 groups=["level_container"]]
 
-[node name="Player" parent="." instance=ExtResource("2_d4810")]
+[node name="Player" parent="." unique_id=1918414200 instance=ExtResource("2_d4810")]
 
-[node name="MainCamera2D" type="Camera2D" parent="." node_paths=PackedStringArray("follow_target")]
+[node name="MainCamera2D" type="Camera2D" parent="." unique_id=1146086805 node_paths=PackedStringArray("follow_target")]
 script = ExtResource("2_w6lgr")
 follow_target = NodePath("../Player")
