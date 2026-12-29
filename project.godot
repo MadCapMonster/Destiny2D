@@ -10,7 +10,7 @@ config_version=5
 
 [application]
 
-config/name="SidescrollerPrototypeKit"
+config/name="Destiny 2D"
 run/main_scene="uid://bxoeih0jwprog"
 config/features=PackedStringArray("4.8", "Mobile")
 config/icon="res://icon.svg"
