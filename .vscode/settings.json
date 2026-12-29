@@ -1,4 +1,4 @@
-﻿{
+{
   "editor.tabSize": 4,
   "editor.insertSpaces": false,
   "editor.formatOnSave": true,
@@ -17,5 +17,6 @@
   },
   "editor.bracketPairColorization.enabled": true,
   "editor.guides.bracketPairs": true,
-  "git.autofetch": true
+  "git.autofetch": true,
+  "godotTools.editorPath.godot4": "c:\\Projects\\Tools\\Godot\\Godot.exe"
 }

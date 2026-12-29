@@ -1,0 +1,42 @@
+{
+  "notes": "Illustrative normalized row bounds. Inspect review contact sheets; adjust bounds for your actual images. Rows are counted top-to-bottom including the unlabeled top row.",
+  "common": {
+    "columns": 8,
+    "left": 0.158,
+    "right": 0.994,
+    "alpha_threshold": 12,
+    "inner_margin": 0.035,
+    "bottom_row_split": {"left": [0.105, 0.455], "right": [0.552, 0.992]},
+    "fps": 8
+  },
+  "enemies": {
+    "dreg": {
+      "size": [64, 64],
+      "rows": [[0.004,0.168],[0.168,0.292],[0.292,0.416],[0.416,0.54],[0.54,0.664],[0.664,0.79],[0.79,1.0]],
+      "animations": {"idle": [0,8], "walk": [1,8], "run": [2,8], "melee": [3,8], "ranged": [4,8], "hit": [6,4], "death": [6,4]},
+      "row_override": {"hit": "bottom_left", "death": "bottom_right"}
+    },
+    "vandal": {
+      "size": [64,64],
+      "rows": [[0.002,0.157],[0.157,0.28],[0.28,0.402],[0.402,0.524],[0.524,0.646],[0.646,0.768],[0.768,0.882],[0.882,1.0]],
+      "animations": {"idle":[0,8],"walk":[1,8],"run":[2,8],"aim":[3,8],"shoot":[4,8],"melee":[5,8],"hit":[7,4],"death":[7,4]},
+      "row_override": {"hit":"bottom_left","death":"bottom_right"}
+    },
+    "captain": {
+      "size": [96,96],
+      "rows": [[0.002,0.157],[0.157,0.28],[0.28,0.402],[0.402,0.524],[0.524,0.646],[0.646,0.768],[0.768,0.882],[0.882,1.0]],
+      "animations": {"idle":[0,8],"walk":[1,8],"run":[2,8],"aim":[3,8],"shoot":[4,8],"melee":[5,8],"hit":[7,4],"death":[7,4]},
+      "row_override": {"hit":"bottom_left","death":"bottom_right"}
+    },
+    "shank": {
+      "size": [48,48],
+      "rows": [[0.002,0.154],[0.154,0.278],[0.278,0.4],[0.4,0.522],[0.522,0.645],[0.645,0.768],[0.768,0.88],[0.88,1.0]],
+      "animations": {"idle":[0,8],"hover":[1,8],"dash":[2,8],"shoot":[3,8],"hit":[4,8],"disabled":[5,8],"death":[6,8]}
+    },
+    "servitor": {
+      "size": [96,96],
+      "rows": [[0.002,0.154],[0.154,0.278],[0.278,0.4],[0.4,0.522],[0.522,0.645],[0.645,0.768],[0.768,0.88],[0.88,1.0]],
+      "animations": {"idle":[0,8],"hover":[1,8],"charge":[2,8],"shoot":[3,8],"shield":[4,8],"hit":[5,8],"death":[6,8]}
+    }
+  }
+}

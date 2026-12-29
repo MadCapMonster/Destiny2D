@@ -1,0 +1,110 @@
+[
+  {
+    "source": "cabal\\background.png",
+    "domain": "environments",
+    "objects": 1,
+    "warning": "Check merged/touching objects and background halos manually"
+  },
+  {
+    "source": "cabal\\environment_atlas_concept.png",
+    "domain": "environments",
+    "objects": 1,
+    "warning": "Check merged/touching objects and background halos manually"
+  },
+  {
+    "source": "fallen\\background.png",
+    "domain": "environments",
+    "objects": 1,
+    "warning": "Check merged/touching objects and background halos manually"
+  },
+  {
+    "source": "fallen\\outpost_background.png",
+    "domain": "environments",
+    "objects": 1,
+    "warning": "Check merged/touching objects and background halos manually"
+  },
+  {
+    "source": "fallen\\platforms_concept_atlas.png",
+    "domain": "environments",
+    "objects": 30,
+    "warning": "Check merged/touching objects and background halos manually"
+  },
+  {
+    "source": "fallen\\props_concept_atlas.png",
+    "domain": "environments",
+    "objects": 33,
+    "warning": "Check merged/touching objects and background halos manually"
+  },
+  {
+    "source": "fallen\\terrain_concept_atlas.png",
+    "domain": "environments",
+    "objects": 48,
+    "warning": "Check merged/touching objects and background halos manually"
+  },
+  {
+    "source": "hive\\background.png",
+    "domain": "environments",
+    "objects": 1,
+    "warning": "Check merged/touching objects and background halos manually"
+  },
+  {
+    "source": "hive\\environment_atlas_concept.png",
+    "domain": "environments",
+    "objects": 67,
+    "warning": "Check merged/touching objects and background halos manually"
+  },
+  {
+    "source": "taken\\background.png",
+    "domain": "environments",
+    "objects": 1,
+    "warning": "Check merged/touching objects and background halos manually"
+  },
+  {
+    "source": "taken\\environment_atlas_concept.png",
+    "domain": "environments",
+    "objects": 55,
+    "warning": "Check merged/touching objects and background halos manually"
+  },
+  {
+    "source": "vex\\background.png",
+    "domain": "environments",
+    "objects": 1,
+    "warning": "Check merged/touching objects and background halos manually"
+  },
+  {
+    "source": "vex\\environment_atlas_concept.png",
+    "domain": "environments",
+    "objects": 14,
+    "warning": "Check merged/touching objects and background halos manually"
+  },
+  {
+    "source": "cabal\\mechanics_atlas_concept.png",
+    "domain": "interactables",
+    "objects": 17,
+    "warning": "Check merged/touching objects and background halos manually"
+  },
+  {
+    "source": "fallen\\mechanics_atlas_concept.png",
+    "domain": "interactables",
+    "objects": 15,
+    "warning": "Check merged/touching objects and background halos manually"
+  },
+  {
+    "source": "hive\\mechanics_atlas_concept.png",
+    "domain": "interactables",
+    "objects": 19,
+    "warning": "Check merged/touching objects and background halos manually"
+  },
+  {
+    "source": "taken\\mechanics_atlas_concept.png",
+    "domain": "interactables",
+    "objects": 26,
+    "warning": "Check merged/touching objects and background halos manually"
+  },
+  {
+    "source": "vex\\mechanics_atlas_concept.png",
+    "domain": "interactables",
+    "objects": 37,
+    "warning": "Check merged/touching objects and background halos manually"
+  }
+]

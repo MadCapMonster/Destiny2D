@@ -1,0 +1,19 @@
+[2026-12-29 10:44:29] [INFO] Pipeline directories ready.
+[2026-12-29 10:44:29] [INFO] ======================================
+[2026-12-29 10:44:29] [INFO] DESTINY 2D ASSET PIPELINE
+[2026-12-29 10:44:29] [INFO] ======================================
+[2026-12-29 10:44:29] [INFO] Project: C:\Projects\Destiny2D
+[2026-12-29 10:44:29] [INFO] Source: C:\Projects\Destiny2D\assets\source_sheets
+[2026-12-29 10:44:29] [INFO] Output: C:\Projects\Destiny2D\assets\processed
+[2026-12-29 10:44:29] [INFO] Found 3 source assets.
+[2026-12-29 10:44:29] [INFO] Processing: a_clean_transparent_background_pixel_97ed1c0b21.png
+[2026-12-29 10:44:29] [INFO] Processing: a_clean_white_transparent_background_9cd56b08e7.png
+[2026-12-29 10:44:29] [INFO] Processing: a_large_sprite_sheet_on_aeaac4af72.png
+[2026-12-29 10:44:29] [INFO] ======================================
+[2026-12-29 10:44:29] [INFO] PIPELINE SUMMARY
+[2026-12-29 10:44:29] [INFO] ======================================
+[2026-12-29 10:44:29] [INFO] Processed: 3
+[2026-12-29 10:44:29] [INFO] Skipped:   0
+[2026-12-29 10:44:29] [INFO] Failed:    0
+[2026-12-29 10:44:29] [INFO] Log:       C:\Projects\Destiny2D\pipeline\logs\asset-pipeline-20261229-104429.log
+[2026-12-29 10:44:29] [INFO] Pipeline completed successfully.

@@ -1,0 +1,99 @@
+{
+  "source": "C:\\Projects\\Destiny2D\\assets\\source_sheets\\fallen",
+  "output": "C:\\Projects\\Destiny2D\\assets\\processed\\enemies\\fallen",
+  "results": {
+    "dreg": {
+      "source_dimensions": [
+        1536,
+        1024
+      ],
+      "frames": 48,
+      "animations": {
+        "idle": 8,
+        "walk": 8,
+        "run": 8,
+        "melee": 8,
+        "ranged": 8,
+        "hit": 4,
+        "death": 4
+      },
+      "issues": [],
+      "spriteframes": "C:\\Projects\\Destiny2D\\assets\\processed\\enemies\\fallen\\dreg\\dreg_sprite_frames.tres"
+    },
+    "vandal": {
+      "source_dimensions": [
+        1536,
+        1024
+      ],
+      "frames": 56,
+      "animations": {
+        "idle": 8,
+        "walk": 8,
+        "run": 8,
+        "aim": 8,
+        "shoot": 8,
+        "melee": 8,
+        "hit": 4,
+        "death": 4
+      },
+      "issues": [],
+      "spriteframes": "C:\\Projects\\Destiny2D\\assets\\processed\\enemies\\fallen\\vandal\\vandal_sprite_frames.tres"
+    },
+    "captain": {
+      "source_dimensions": [
+        452,
+        301
+      ],
+      "frames": 56,
+      "animations": {
+        "idle": 8,
+        "walk": 8,
+        "run": 8,
+        "aim": 8,
+        "shoot": 8,
+        "melee": 8,
+        "hit": 4,
+        "death": 4
+      },
+      "issues": [],
+      "spriteframes": "C:\\Projects\\Destiny2D\\assets\\processed\\enemies\\fallen\\captain\\captain_sprite_frames.tres"
+    },
+    "shank": {
+      "source_dimensions": [
+        452,
+        301
+      ],
+      "frames": 56,
+      "animations": {
+        "idle": 8,
+        "hover": 8,
+        "dash": 8,
+        "shoot": 8,
+        "hit": 8,
+        "disabled": 8,
+        "death": 8
+      },
+      "issues": [],
+      "spriteframes": "C:\\Projects\\Destiny2D\\assets\\processed\\enemies\\fallen\\shank\\shank_sprite_frames.tres"
+    },
+    "servitor": {
+      "source_dimensions": [
+        452,
+        301
+      ],
+      "frames": 56,
+      "animations": {
+        "idle": 8,
+        "hover": 8,
+        "charge": 8,
+        "shoot": 8,
+        "shield": 8,
+        "hit": 8,
+        "death": 8
+      },
+      "issues": [],
+      "spriteframes": "C:\\Projects\\Destiny2D\\assets\\processed\\enemies\\fallen\\servitor\\servitor_sprite_frames.tres"
+    }
+  },
+  "warnings": []
+}

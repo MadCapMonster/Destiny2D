@@ -1,0 +1,19 @@
+[2026-12-29 10:52:50] [INFO] Pipeline directories ready.
+[2026-12-29 10:52:50] [INFO] ======================================
+[2026-12-29 10:52:50] [INFO] DESTINY 2D ASSET PIPELINE
+[2026-12-29 10:52:50] [INFO] ======================================
+[2026-12-29 10:52:50] [INFO] Project: C:\Projects\Destiny2D
+[2026-12-29 10:52:50] [INFO] Source: C:\Projects\Destiny2D\assets\source_sheets
+[2026-12-29 10:52:50] [INFO] Output: C:\Projects\Destiny2D\assets\processed
+[2026-12-29 10:52:50] [INFO] Found 3 source assets.
+[2026-12-29 10:52:50] [INFO] Processing: guardian\hunter.png
+[2026-12-29 10:52:50] [INFO] Processing: guardian\titan.png
+[2026-12-29 10:52:50] [INFO] Processing: guardian\warlock.png
+[2026-12-29 10:52:50] [INFO] ======================================
+[2026-12-29 10:52:50] [INFO] PIPELINE SUMMARY
+[2026-12-29 10:52:50] [INFO] ======================================
+[2026-12-29 10:52:50] [INFO] Processed: 3
+[2026-12-29 10:52:50] [INFO] Skipped:   0
+[2026-12-29 10:52:50] [INFO] Failed:    0
+[2026-12-29 10:52:50] [INFO] Log:       C:\Projects\Destiny2D\pipeline\logs\asset-pipeline-20261229-105250.log
+[2026-12-29 10:52:50] [INFO] Pipeline completed successfully.

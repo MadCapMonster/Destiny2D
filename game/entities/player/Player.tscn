@@ -1,4 +1,4 @@
-[gd_scene load_steps=39 format=3 uid="uid://3ki3w2amel8k"]
+[gd_scene format=3 uid="uid://3ki3w2amel8k"]
 
 [ext_resource type="Script" uid="uid://crlmtf34x0icm" path="res://game/entities/player/player.gd" id="1_83uri"]
 [ext_resource type="PackedScene" uid="uid://cigj4m4j3hllx" path="res://game/shared/components/VisualComponent.tscn" id="2_mvapb"]
@@ -929,7 +929,7 @@ _data = {
 radius = 3.5
 height = 29.0
 
-[node name="Player" type="CharacterBody2D" node_paths=PackedStringArray("coyote_timer", "jump_buffer") groups=["actor"]]
+[node name="Player" type="CharacterBody2D" unique_id=1458110113 node_paths=PackedStringArray("coyote_timer", "jump_buffer") groups=["actor"]]
 floor_constant_speed = true
 floor_snap_length = 1.5
 safe_margin = 0.12
@@ -937,61 +937,59 @@ script = ExtResource("1_83uri")
 coyote_timer = NodePath("CoyoteTimeComponent")
 jump_buffer = NodePath("JumpBufferComponent")
 
-[node name="VisualComponent" parent="." instance=ExtResource("2_mvapb")]
+[node name="VisualComponent" parent="." unique_id=530625159 instance=ExtResource("2_mvapb")]
 
-[node name="Sprite2D" type="Sprite2D" parent="VisualComponent"]
+[node name="Sprite2D" type="Sprite2D" parent="VisualComponent" unique_id=1625443356]
 offset = Vector2(0, -15)
 hframes = 8
 
-[node name="AnimationPlayer" type="AnimationPlayer" parent="."]
-libraries = {
-&"": SubResource("AnimationLibrary_xmp2y")
-}
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=1490652989]
+libraries/ = SubResource("AnimationLibrary_xmp2y")
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=29899573]
 position = Vector2(-0.5, -12.5)
 shape = SubResource("CapsuleShape2D_m4817")
 
-[node name="CoyoteTimeComponent" parent="." node_paths=PackedStringArray("entity") instance=ExtResource("14_ir7ey")]
+[node name="CoyoteTimeComponent" parent="." unique_id=1721164373 node_paths=PackedStringArray("entity") instance=ExtResource("14_ir7ey")]
 entity = NodePath("..")
 
-[node name="JumpBufferComponent" parent="." node_paths=PackedStringArray("entity") instance=ExtResource("15_m4817")]
+[node name="JumpBufferComponent" parent="." unique_id=320224463 node_paths=PackedStringArray("entity") instance=ExtResource("15_m4817")]
 entity = NodePath("..")
 
-[node name="MovementComponent" parent="." node_paths=PackedStringArray("entity") instance=ExtResource("12_m48q3")]
+[node name="MovementComponent" parent="." unique_id=1636423342 node_paths=PackedStringArray("entity") instance=ExtResource("12_m48q3")]
 settings = ExtResource("13_f1mrx")
 entity = NodePath("..")
 
-[node name="PlayerStateMachineComponent" parent="." node_paths=PackedStringArray("_default_state", "entity") instance=ExtResource("3_deat1")]
+[node name="PlayerStateMachineComponent" parent="." unique_id=370450545 node_paths=PackedStringArray("_default_state", "entity") instance=ExtResource("3_deat1")]
 _default_state = NodePath("IdleState")
 entity = NodePath("..")
 
-[node name="IdleState" type="Node" parent="PlayerStateMachineComponent"]
+[node name="IdleState" type="Node" parent="PlayerStateMachineComponent" unique_id=961626232]
 script = ExtResource("15_m48q3")
 
-[node name="WalkState" type="Node" parent="PlayerStateMachineComponent"]
+[node name="WalkState" type="Node" parent="PlayerStateMachineComponent" unique_id=205210319]
 script = ExtResource("15_ltmxc")
 
-[node name="RunState" type="Node" parent="PlayerStateMachineComponent"]
+[node name="RunState" type="Node" parent="PlayerStateMachineComponent" unique_id=1377247893]
 script = ExtResource("16_ltmxc")
 
-[node name="CrouchIdleState" type="Node" parent="PlayerStateMachineComponent"]
+[node name="CrouchIdleState" type="Node" parent="PlayerStateMachineComponent" unique_id=1524416037]
 script = ExtResource("17_ofney")
 
-[node name="CrouchWalkState" type="Node" parent="PlayerStateMachineComponent"]
+[node name="CrouchWalkState" type="Node" parent="PlayerStateMachineComponent" unique_id=2012434629]
 script = ExtResource("18_tmfp6")
 
-[node name="JumpState" type="Node" parent="PlayerStateMachineComponent"]
+[node name="JumpState" type="Node" parent="PlayerStateMachineComponent" unique_id=167254030]
 script = ExtResource("19_j4f6m")
 
-[node name="FallState" type="Node" parent="PlayerStateMachineComponent"]
+[node name="FallState" type="Node" parent="PlayerStateMachineComponent" unique_id=1747522884]
 script = ExtResource("21_eupf2")
 
-[node name="SlideState" type="Node" parent="PlayerStateMachineComponent"]
+[node name="SlideState" type="Node" parent="PlayerStateMachineComponent" unique_id=1485341780]
 script = ExtResource("22_hmim6")
 
-[node name="SlideRecoveryState" type="Node" parent="PlayerStateMachineComponent"]
+[node name="SlideRecoveryState" type="Node" parent="PlayerStateMachineComponent" unique_id=1010913673]
 script = ExtResource("23_tdtf4")
 
-[node name="FreezedState" type="Node" parent="PlayerStateMachineComponent"]
+[node name="FreezedState" type="Node" parent="PlayerStateMachineComponent" unique_id=1852500708]
 script = ExtResource("24_1fvfj")
