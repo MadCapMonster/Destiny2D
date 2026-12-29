@@ -1,0 +1,30 @@
+{
+  "description": "Provisional layout: 8 columns x 6 rows. Adjust per sheet after reviewing output. Row names are guesses, not verified animation labels.",
+  "defaults": {
+    "columns": 8,
+    "rows": 6,
+    "left": 0.0,
+    "right": 1.0,
+    "top": 0.0,
+    "bottom": 1.0,
+    "cell_inset": 0.015,
+    "background_threshold": 36,
+    "frame_size": [128,128],
+    "animations": ["idle", "walk", "run", "aim", "attack", "death"],
+    "fps": 8
+  },
+  "factions": {
+    "hive": ["thrall", "acolyte", "knight", "wizard", "ogre"],
+    "vex": ["goblin", "hobgoblin", "minotaur", "harpy", "hydra"],
+    "cabal": ["legionary", "centurion", "phalanx", "psion", "colossus"],
+    "taken": ["thrall", "vandal", "knight", "wizard", "captain"]
+  },
+  "overrides": {
+    "hive/ogre": {"frame_size": [160,160], "rows": 7, "animations": ["idle", "walk", "run", "melee", "blast", "hit", "death"]},
+    "vex/harpy": {"frame_size": [112,112]},
+    "vex/hydra": {"frame_size": [160,160]},
+    "vex/minotaur": {"frame_size": [144,144]},
+    "cabal/colossus": {"frame_size": [160,160]},
+    "taken/knight": {"frame_size": [144,144]}
+  }
+}

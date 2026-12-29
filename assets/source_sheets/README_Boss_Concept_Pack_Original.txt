@@ -1,0 +1,1 @@
+Five faction boss animation CONCEPT sheets for Destiny2D. One boss per faction, not one boss per enemy type. Extract into C:\Projects\Destiny2D\. White backgrounds and uneven spacing require cleanup and validation before use in Godot. Visual in this file was generated with Microsoft Copilot.

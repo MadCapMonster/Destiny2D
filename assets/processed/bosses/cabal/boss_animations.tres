@@ -1,0 +1,36 @@
+[gd_resource type="SpriteFrames" load_steps=25 format=3]
+
+[ext_resource type="Texture2D" path="res://assets/processed/bosses/cabal/idle/00.png" id="1"]
+[ext_resource type="Texture2D" path="res://assets/processed/bosses/cabal/idle/01.png" id="2"]
+[ext_resource type="Texture2D" path="res://assets/processed/bosses/cabal/idle/02.png" id="3"]
+[ext_resource type="Texture2D" path="res://assets/processed/bosses/cabal/idle/03.png" id="4"]
+[ext_resource type="Texture2D" path="res://assets/processed/bosses/cabal/move/00.png" id="5"]
+[ext_resource type="Texture2D" path="res://assets/processed/bosses/cabal/move/01.png" id="6"]
+[ext_resource type="Texture2D" path="res://assets/processed/bosses/cabal/move/02.png" id="7"]
+[ext_resource type="Texture2D" path="res://assets/processed/bosses/cabal/move/03.png" id="8"]
+[ext_resource type="Texture2D" path="res://assets/processed/bosses/cabal/primary_attack/00.png" id="9"]
+[ext_resource type="Texture2D" path="res://assets/processed/bosses/cabal/primary_attack/01.png" id="10"]
+[ext_resource type="Texture2D" path="res://assets/processed/bosses/cabal/primary_attack/02.png" id="11"]
+[ext_resource type="Texture2D" path="res://assets/processed/bosses/cabal/primary_attack/03.png" id="12"]
+[ext_resource type="Texture2D" path="res://assets/processed/bosses/cabal/special_attack/00.png" id="13"]
+[ext_resource type="Texture2D" path="res://assets/processed/bosses/cabal/special_attack/01.png" id="14"]
+[ext_resource type="Texture2D" path="res://assets/processed/bosses/cabal/special_attack/02.png" id="15"]
+[ext_resource type="Texture2D" path="res://assets/processed/bosses/cabal/special_attack/03.png" id="16"]
+[ext_resource type="Texture2D" path="res://assets/processed/bosses/cabal/hit/00.png" id="17"]
+[ext_resource type="Texture2D" path="res://assets/processed/bosses/cabal/hit/01.png" id="18"]
+[ext_resource type="Texture2D" path="res://assets/processed/bosses/cabal/hit/02.png" id="19"]
+[ext_resource type="Texture2D" path="res://assets/processed/bosses/cabal/hit/03.png" id="20"]
+[ext_resource type="Texture2D" path="res://assets/processed/bosses/cabal/death/00.png" id="21"]
+[ext_resource type="Texture2D" path="res://assets/processed/bosses/cabal/death/01.png" id="22"]
+[ext_resource type="Texture2D" path="res://assets/processed/bosses/cabal/death/02.png" id="23"]
+[ext_resource type="Texture2D" path="res://assets/processed/bosses/cabal/death/03.png" id="24"]
+
+[resource]
+animations = [
+{"frames": [ExtResource("1"), ExtResource("2"), ExtResource("3"), ExtResource("4")], "loop": true, "name": &"idle", "speed": 8.0},
+{"frames": [ExtResource("5"), ExtResource("6"), ExtResource("7"), ExtResource("8")], "loop": true, "name": &"move", "speed": 8.0},
+{"frames": [ExtResource("9"), ExtResource("10"), ExtResource("11"), ExtResource("12")], "loop": false, "name": &"primary_attack", "speed": 8.0},
+{"frames": [ExtResource("13"), ExtResource("14"), ExtResource("15"), ExtResource("16")], "loop": false, "name": &"special_attack", "speed": 8.0},
+{"frames": [ExtResource("17"), ExtResource("18"), ExtResource("19"), ExtResource("20")], "loop": false, "name": &"hit", "speed": 8.0},
+{"frames": [ExtResource("21"), ExtResource("22"), ExtResource("23"), ExtResource("24")], "loop": false, "name": &"death", "speed": 8.0}
+]

@@ -1,0 +1,346 @@
+{
+  "warning": "Grid layouts and animation labels are provisional. Review each preview before use.",
+  "results": {
+    "hive/thrall": {
+      "status": "processed",
+      "source_size": [
+        1536,
+        1024
+      ],
+      "animations": {
+        "idle": 8,
+        "walk": 8,
+        "run": 8,
+        "aim": 8,
+        "attack": 8,
+        "death": 8
+      },
+      "issues": [],
+      "review": "C:\\Projects\\Destiny2D\\assets\\processed\\enemies\\hive\\thrall\\review.png"
+    },
+    "hive/acolyte": {
+      "status": "processed",
+      "source_size": [
+        1536,
+        1024
+      ],
+      "animations": {
+        "idle": 8,
+        "walk": 8,
+        "run": 8,
+        "aim": 8,
+        "attack": 8,
+        "death": 8
+      },
+      "issues": [],
+      "review": "C:\\Projects\\Destiny2D\\assets\\processed\\enemies\\hive\\acolyte\\review.png"
+    },
+    "hive/knight": {
+      "status": "processed",
+      "source_size": [
+        1536,
+        1024
+      ],
+      "animations": {
+        "idle": 8,
+        "walk": 8,
+        "run": 8,
+        "aim": 8,
+        "attack": 8,
+        "death": 8
+      },
+      "issues": [],
+      "review": "C:\\Projects\\Destiny2D\\assets\\processed\\enemies\\hive\\knight\\review.png"
+    },
+    "hive/wizard": {
+      "status": "processed",
+      "source_size": [
+        1536,
+        1024
+      ],
+      "animations": {
+        "idle": 8,
+        "walk": 8,
+        "run": 8,
+        "aim": 8,
+        "attack": 8,
+        "death": 8
+      },
+      "issues": [],
+      "review": "C:\\Projects\\Destiny2D\\assets\\processed\\enemies\\hive\\wizard\\review.png"
+    },
+    "hive/ogre": {
+      "status": "processed",
+      "source_size": [
+        1536,
+        1024
+      ],
+      "animations": {
+        "idle": 8,
+        "walk": 8,
+        "run": 8,
+        "melee": 8,
+        "blast": 8,
+        "hit": 8,
+        "death": 8
+      },
+      "issues": [],
+      "review": "C:\\Projects\\Destiny2D\\assets\\processed\\enemies\\hive\\ogre\\review.png"
+    },
+    "vex/goblin": {
+      "status": "processed",
+      "source_size": [
+        1536,
+        1024
+      ],
+      "animations": {
+        "idle": 8,
+        "walk": 8,
+        "run": 8,
+        "aim": 8,
+        "attack": 8,
+        "death": 8
+      },
+      "issues": [],
+      "review": "C:\\Projects\\Destiny2D\\assets\\processed\\enemies\\vex\\goblin\\review.png"
+    },
+    "vex/hobgoblin": {
+      "status": "processed",
+      "source_size": [
+        1536,
+        1024
+      ],
+      "animations": {
+        "idle": 8,
+        "walk": 8,
+        "run": 8,
+        "aim": 8,
+        "attack": 8,
+        "death": 8
+      },
+      "issues": [],
+      "review": "C:\\Projects\\Destiny2D\\assets\\processed\\enemies\\vex\\hobgoblin\\review.png"
+    },
+    "vex/minotaur": {
+      "status": "processed",
+      "source_size": [
+        1536,
+        1024
+      ],
+      "animations": {
+        "idle": 8,
+        "walk": 8,
+        "run": 8,
+        "aim": 8,
+        "attack": 8,
+        "death": 8
+      },
+      "issues": [],
+      "review": "C:\\Projects\\Destiny2D\\assets\\processed\\enemies\\vex\\minotaur\\review.png"
+    },
+    "vex/harpy": {
+      "status": "processed",
+      "source_size": [
+        1536,
+        1024
+      ],
+      "animations": {
+        "idle": 8,
+        "walk": 8,
+        "run": 8,
+        "aim": 8,
+        "attack": 8,
+        "death": 8
+      },
+      "issues": [],
+      "review": "C:\\Projects\\Destiny2D\\assets\\processed\\enemies\\vex\\harpy\\review.png"
+    },
+    "vex/hydra": {
+      "status": "processed",
+      "source_size": [
+        1536,
+        1024
+      ],
+      "animations": {
+        "idle": 8,
+        "walk": 8,
+        "run": 8,
+        "aim": 8,
+        "attack": 8,
+        "death": 8
+      },
+      "issues": [],
+      "review": "C:\\Projects\\Destiny2D\\assets\\processed\\enemies\\vex\\hydra\\review.png"
+    },
+    "cabal/legionary": {
+      "status": "processed",
+      "source_size": [
+        1536,
+        1024
+      ],
+      "animations": {
+        "idle": 8,
+        "walk": 8,
+        "run": 8,
+        "aim": 8,
+        "attack": 8,
+        "death": 8
+      },
+      "issues": [],
+      "review": "C:\\Projects\\Destiny2D\\assets\\processed\\enemies\\cabal\\legionary\\review.png"
+    },
+    "cabal/centurion": {
+      "status": "processed",
+      "source_size": [
+        1536,
+        1024
+      ],
+      "animations": {
+        "idle": 8,
+        "walk": 8,
+        "run": 8,
+        "aim": 8,
+        "attack": 8,
+        "death": 8
+      },
+      "issues": [],
+      "review": "C:\\Projects\\Destiny2D\\assets\\processed\\enemies\\cabal\\centurion\\review.png"
+    },
+    "cabal/phalanx": {
+      "status": "processed",
+      "source_size": [
+        1536,
+        1024
+      ],
+      "animations": {
+        "idle": 8,
+        "walk": 8,
+        "run": 8,
+        "aim": 8,
+        "attack": 8,
+        "death": 8
+      },
+      "issues": [],
+      "review": "C:\\Projects\\Destiny2D\\assets\\processed\\enemies\\cabal\\phalanx\\review.png"
+    },
+    "cabal/psion": {
+      "status": "processed",
+      "source_size": [
+        1536,
+        1024
+      ],
+      "animations": {
+        "idle": 8,
+        "walk": 8,
+        "run": 8,
+        "aim": 8,
+        "attack": 8,
+        "death": 8
+      },
+      "issues": [],
+      "review": "C:\\Projects\\Destiny2D\\assets\\processed\\enemies\\cabal\\psion\\review.png"
+    },
+    "cabal/colossus": {
+      "status": "processed",
+      "source_size": [
+        1536,
+        1024
+      ],
+      "animations": {
+        "idle": 8,
+        "walk": 8,
+        "run": 8,
+        "aim": 8,
+        "attack": 8,
+        "death": 8
+      },
+      "issues": [],
+      "review": "C:\\Projects\\Destiny2D\\assets\\processed\\enemies\\cabal\\colossus\\review.png"
+    },
+    "taken/thrall": {
+      "status": "processed",
+      "source_size": [
+        1536,
+        1024
+      ],
+      "animations": {
+        "idle": 8,
+        "walk": 8,
+        "run": 8,
+        "aim": 8,
+        "attack": 8,
+        "death": 8
+      },
+      "issues": [],
+      "review": "C:\\Projects\\Destiny2D\\assets\\processed\\enemies\\taken\\thrall\\review.png"
+    },
+    "taken/vandal": {
+      "status": "processed",
+      "source_size": [
+        1536,
+        1024
+      ],
+      "animations": {
+        "idle": 8,
+        "walk": 8,
+        "run": 8,
+        "aim": 8,
+        "attack": 8,
+        "death": 8
+      },
+      "issues": [],
+      "review": "C:\\Projects\\Destiny2D\\assets\\processed\\enemies\\taken\\vandal\\review.png"
+    },
+    "taken/knight": {
+      "status": "processed",
+      "source_size": [
+        1536,
+        1024
+      ],
+      "animations": {
+        "idle": 8,
+        "walk": 8,
+        "run": 8,
+        "aim": 8,
+        "attack": 8,
+        "death": 8
+      },
+      "issues": [],
+      "review": "C:\\Projects\\Destiny2D\\assets\\processed\\enemies\\taken\\knight\\review.png"
+    },
+    "taken/wizard": {
+      "status": "processed",
+      "source_size": [
+        1536,
+        1024
+      ],
+      "animations": {
+        "idle": 8,
+        "walk": 8,
+        "run": 8,
+        "aim": 8,
+        "attack": 8,
+        "death": 8
+      },
+      "issues": [],
+      "review": "C:\\Projects\\Destiny2D\\assets\\processed\\enemies\\taken\\wizard\\review.png"
+    },
+    "taken/captain": {
+      "status": "processed",
+      "source_size": [
+        1536,
+        1024
+      ],
+      "animations": {
+        "idle": 8,
+        "walk": 8,
+        "run": 8,
+        "aim": 8,
+        "attack": 8,
+        "death": 8
+      },
+      "issues": [],
+      "review": "C:\\Projects\\Destiny2D\\assets\\processed\\enemies\\taken\\captain\\review.png"
+    }
+  }
+}

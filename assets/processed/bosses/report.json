@@ -1,0 +1,27 @@
+[
+  {
+    "faction": "fallen",
+    "status": "extracted",
+    "frames": 24
+  },
+  {
+    "faction": "hive",
+    "status": "extracted",
+    "frames": 24
+  },
+  {
+    "faction": "vex",
+    "status": "extracted",
+    "frames": 24
+  },
+  {
+    "faction": "cabal",
+    "status": "extracted",
+    "frames": 24
+  },
+  {
+    "faction": "taken",
+    "status": "extracted",
+    "frames": 24
+  }
+]
