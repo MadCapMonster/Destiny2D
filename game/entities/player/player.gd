@@ -1,5 +1,7 @@
 class_name Player extends CharacterBody2D
 
+const GuardianFrames = preload("res://game/guardian/guardian_sprite_frames.gd")
+
 ##TODO: Remove collision shape skew from animations
 
 #COMPONENTS
@@ -17,6 +19,7 @@ var is_freezed: bool = false
 @onready var anim_player: AnimationPlayer = $AnimationPlayer
 @onready var visual_root: Node2D = $VisualComponent
 @onready var sprite: Sprite2D = $VisualComponent/Sprite2D
+var guardian_sprite: AnimatedSprite2D
 
 ## PUBLIC METHODS
 func use_coyote_timer() -> bool:
@@ -78,6 +81,14 @@ func play_animation(state: EntityEnums.STATE) -> void:
 		EntityEnums.STATE.CROUCH_WALK: anim_player.play("crouch_walk")
 		EntityEnums.STATE.SLIDE: anim_player.play("slide")
 		EntityEnums.STATE.SLIDE_RECOVERY: anim_player.play("slide_recovery")
+	if guardian_sprite:
+		match state:
+			EntityEnums.STATE.WALK, EntityEnums.STATE.RUN, EntityEnums.STATE.CROUCH_WALK:
+				guardian_sprite.play(&"run")
+			EntityEnums.STATE.JUMP, EntityEnums.STATE.FALL:
+				guardian_sprite.play(&"jump")
+			_:
+				guardian_sprite.play(&"idle")
 
 func set_animation_speed_scale(value: float) -> void:
 	anim_player.speed_scale = value
@@ -93,6 +104,19 @@ func change_collision_lane(layer_num: int = 2, activate: bool = true) -> void:
 func _ready() -> void:
 	if !Globals.player:
 		Globals.register_player(self)
+	if Globals.selected_guardian != &"":
+		var path := "res://assets/source_sheets/guardian/%s.png" % Globals.selected_guardian
+		var sheet := load(path) as Texture2D
+		if sheet:
+			guardian_sprite = AnimatedSprite2D.new()
+			guardian_sprite.sprite_frames = GuardianFrames.create(Globals.selected_guardian, sheet)
+			guardian_sprite.scale = Vector2(0.3, 0.3)
+			guardian_sprite.position = Vector2(0, -15.75)
+			visual_root.add_child(guardian_sprite)
+			sprite.hide()
+			guardian_sprite.play(&"idle")
+		else:
+			push_error("Guardian sprite sheet not found: " + path)
 	
 	if movement:
 		movement.facing.connect(_on_facing)

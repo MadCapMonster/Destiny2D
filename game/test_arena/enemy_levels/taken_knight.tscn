@@ -1,0 +1,4 @@
+[gd_scene load_steps=2 format=3]
+[ext_resource type="PackedScene" path="res://game/test_arena/shooting_range.tscn" id="1"]
+[node name="TakenKnightTest" instance=ExtResource("1")]
+initial_selection = "taken/knight"

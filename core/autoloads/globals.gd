@@ -2,6 +2,7 @@ extends Node
 
 var player: Player = null
 var main_camera: MainCamera = null
+var selected_guardian: StringName = &""
 
 func register_player(node: Player) -> void:
 	player = node

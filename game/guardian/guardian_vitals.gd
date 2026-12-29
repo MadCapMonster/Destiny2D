@@ -6,6 +6,7 @@ signal died
 @export var max_shield: float = 100.0
 @export var shield_recharge_delay: float = 4.0
 @export var shield_recharge_rate: float = 25.0
+@export var invulnerable: bool = false
 var health: float
 var shield: float
 var recharge_timer: float = 0.0
@@ -17,7 +18,7 @@ func _process(delta: float) -> void:
         shield = minf(max_shield, shield + shield_recharge_rate * delta)
         values_changed.emit(health, shield)
 func take_damage(amount: float) -> void:
-    if amount <= 0.0 or health <= 0.0: return
+    if invulnerable or amount <= 0.0 or health <= 0.0: return
     recharge_timer = shield_recharge_delay
     var absorbed := minf(shield, amount)
     shield -= absorbed
