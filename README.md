@@ -1,5 +1,6 @@
 # Destiny2D
 
+
 **A personal Godot learning project inspired by the gameplay and world of Destiny.**
 
 Destiny2D is an experimental 2D action-platformer project built primarily to learn **Godot**, **GDScript**, and the process of developing a game from the ground up. The aim is to explore how the movement, combat, encounters, and progression systems of a large-scale sci-fi action game could be reimagined in a side-scrolling format.
