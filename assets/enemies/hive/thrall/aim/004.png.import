@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://bxfe38pj7p77x"
-path="res://.godot/imported/004.png-bf675da1a44fd0077011a7ec7194c368.ctex"
+path="res://.godot/imported/004.png-4c2f000b4c123e547bd8301cffe9112c.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/processed/enemies/hive/thrall/aim/004.png"
-dest_files=["res://.godot/imported/004.png-bf675da1a44fd0077011a7ec7194c368.ctex"]
+source_file="res://assets/enemies/hive/thrall/aim/004.png"
+dest_files=["res://.godot/imported/004.png-4c2f000b4c123e547bd8301cffe9112c.ctex"]
 
 [params]
 

@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://blgb6e1eecxyx"
-path="res://.godot/imported/00.png-66fa30483cd0cf50056ac422fc93e536.ctex"
+path="res://.godot/imported/00.png-65ac95786813c8ca58eef0654fa642a8.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/processed/bosses/hive/move/00.png"
-dest_files=["res://.godot/imported/00.png-66fa30483cd0cf50056ac422fc93e536.ctex"]
+source_file="res://assets/enemies/bosses/hive/move/00.png"
+dest_files=["res://.godot/imported/00.png-65ac95786813c8ca58eef0654fa642a8.ctex"]
 
 [params]
 

@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://bktad814q6tuf"
-path="res://.godot/imported/review.png-1f0c116b8b83df44d27f8242cb811962.ctex"
+path="res://.godot/imported/review.png-c982fe6d115b888f605d4a0b92af8ac4.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/processed/enemies/cabal/phalanx/review.png"
-dest_files=["res://.godot/imported/review.png-1f0c116b8b83df44d27f8242cb811962.ctex"]
+source_file="res://assets/enemies/cabal/phalanx/review.png"
+dest_files=["res://.godot/imported/review.png-c982fe6d115b888f605d4a0b92af8ac4.ctex"]
 
 [params]
 

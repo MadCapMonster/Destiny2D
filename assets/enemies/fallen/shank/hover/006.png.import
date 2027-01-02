@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://bomxo0rqiqe42"
-path="res://.godot/imported/006.png-248bed49cb2b226466fb108db7814f47.ctex"
+path="res://.godot/imported/006.png-2e8098fdf0fd6904ade38ebb66c4797d.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/processed/enemies/fallen/shank/hover/006.png"
-dest_files=["res://.godot/imported/006.png-248bed49cb2b226466fb108db7814f47.ctex"]
+source_file="res://assets/enemies/fallen/shank/hover/006.png"
+dest_files=["res://.godot/imported/006.png-2e8098fdf0fd6904ade38ebb66c4797d.ctex"]
 
 [params]
 

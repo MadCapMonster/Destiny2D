@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://sidld7buqhfn"
-path="res://.godot/imported/warlock.png-987e049bd55d4b24abc989c551f19377.ctex"
+path="res://.godot/imported/warlock.png-dad81b61edc8fac963947b5b5ffc24ec.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/processed/guardian/warlock.png"
-dest_files=["res://.godot/imported/warlock.png-987e049bd55d4b24abc989c551f19377.ctex"]
+source_file="res://assets/characters/guardian/warlock.png"
+dest_files=["res://.godot/imported/warlock.png-dad81b61edc8fac963947b5b5ffc24ec.ctex"]
 
 [params]
 

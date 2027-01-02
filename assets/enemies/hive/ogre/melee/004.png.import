@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://dlcjmkdersuil"
-path="res://.godot/imported/004.png-e24da388d05a60071e58fc21ec388944.ctex"
+path="res://.godot/imported/004.png-2749e6b49669dc88373534916cdca7d6.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/processed/enemies/hive/ogre/melee/004.png"
-dest_files=["res://.godot/imported/004.png-e24da388d05a60071e58fc21ec388944.ctex"]
+source_file="res://assets/enemies/hive/ogre/melee/004.png"
+dest_files=["res://.godot/imported/004.png-2749e6b49669dc88373534916cdca7d6.ctex"]
 
 [params]
 

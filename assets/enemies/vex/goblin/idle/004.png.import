@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://pad01u55277t"
-path="res://.godot/imported/004.png-cf7231f8abf5587e26a0ebf4767b27c3.ctex"
+path="res://.godot/imported/004.png-55c495b337171d51d13463ea14a802fe.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/processed/enemies/vex/goblin/idle/004.png"
-dest_files=["res://.godot/imported/004.png-cf7231f8abf5587e26a0ebf4767b27c3.ctex"]
+source_file="res://assets/enemies/vex/goblin/idle/004.png"
+dest_files=["res://.godot/imported/004.png-55c495b337171d51d13463ea14a802fe.ctex"]
 
 [params]
 

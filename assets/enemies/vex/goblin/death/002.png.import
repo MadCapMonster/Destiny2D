@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://6e1t8u48kaux"
-path="res://.godot/imported/002.png-860015ca45f3765d8c26a90957d807e4.ctex"
+path="res://.godot/imported/002.png-d4093946dbb4828539c2b16614d13748.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/processed/enemies/vex/goblin/death/002.png"
-dest_files=["res://.godot/imported/002.png-860015ca45f3765d8c26a90957d807e4.ctex"]
+source_file="res://assets/enemies/vex/goblin/death/002.png"
+dest_files=["res://.godot/imported/002.png-d4093946dbb4828539c2b16614d13748.ctex"]
 
 [params]
 

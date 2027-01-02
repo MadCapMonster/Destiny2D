@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://bhd0bhwcfv3py"
-path="res://.godot/imported/006.png-0dc31f75484fbfbfcdda9881c838b333.ctex"
+path="res://.godot/imported/006.png-48cd08969984c197e6fee495aaea4355.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/processed/enemies/vex/hydra/idle/006.png"
-dest_files=["res://.godot/imported/006.png-0dc31f75484fbfbfcdda9881c838b333.ctex"]
+source_file="res://assets/enemies/vex/hydra/idle/006.png"
+dest_files=["res://.godot/imported/006.png-48cd08969984c197e6fee495aaea4355.ctex"]
 
 [params]
 

@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://nfr5smdeiowt"
-path="res://.godot/imported/001.png-632298fc6daaa4ef84c999c9d34770d4.ctex"
+path="res://.godot/imported/001.png-eff034775bda68c4cbd5d0512256d472.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/processed/enemies/hive/acolyte/idle/001.png"
-dest_files=["res://.godot/imported/001.png-632298fc6daaa4ef84c999c9d34770d4.ctex"]
+source_file="res://assets/enemies/hive/acolyte/idle/001.png"
+dest_files=["res://.godot/imported/001.png-eff034775bda68c4cbd5d0512256d472.ctex"]
 
 [params]
 

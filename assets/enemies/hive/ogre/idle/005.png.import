@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://cg15jwal6jln0"
-path="res://.godot/imported/005.png-f1a130efe3aed0ab216497288235f2e0.ctex"
+path="res://.godot/imported/005.png-8a44542f7a06a8a2209e8fbc2b43f5cd.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/processed/enemies/hive/ogre/idle/005.png"
-dest_files=["res://.godot/imported/005.png-f1a130efe3aed0ab216497288235f2e0.ctex"]
+source_file="res://assets/enemies/hive/ogre/idle/005.png"
+dest_files=["res://.godot/imported/005.png-8a44542f7a06a8a2209e8fbc2b43f5cd.ctex"]
 
 [params]
 

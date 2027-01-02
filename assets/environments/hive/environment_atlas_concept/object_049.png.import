@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://dkcebk1bm74lk"
-path="res://.godot/imported/object_049.png-7082b41d3debded6a90ef641588eb7e8.ctex"
+path="res://.godot/imported/object_049.png-4d0e5b60bdbf6593f7c15c195a540bcf.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/processed/environments/hive/environment_atlas_concept/object_049.png"
-dest_files=["res://.godot/imported/object_049.png-7082b41d3debded6a90ef641588eb7e8.ctex"]
+source_file="res://assets/environments/hive/environment_atlas_concept/object_049.png"
+dest_files=["res://.godot/imported/object_049.png-4d0e5b60bdbf6593f7c15c195a540bcf.ctex"]
 
 [params]
 

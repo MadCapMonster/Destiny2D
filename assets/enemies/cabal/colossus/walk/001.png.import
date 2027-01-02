@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://dtn714r5yar27"
-path="res://.godot/imported/001.png-96221caf2b5ea16b787405fb4ca40bb9.ctex"
+path="res://.godot/imported/001.png-2d9913c094ff55bcf92ec4c2e11afef9.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/processed/enemies/cabal/colossus/walk/001.png"
-dest_files=["res://.godot/imported/001.png-96221caf2b5ea16b787405fb4ca40bb9.ctex"]
+source_file="res://assets/enemies/cabal/colossus/walk/001.png"
+dest_files=["res://.godot/imported/001.png-2d9913c094ff55bcf92ec4c2e11afef9.ctex"]
 
 [params]
 

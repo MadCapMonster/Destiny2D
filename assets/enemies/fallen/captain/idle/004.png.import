@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://cuhybdhvt173x"
-path="res://.godot/imported/004.png-f6d6b26d1238723bdaeff473c3cb34ad.ctex"
+path="res://.godot/imported/004.png-ad901bb3c5689dc9e0fe78cab787e380.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/processed/enemies/fallen/captain/idle/004.png"
-dest_files=["res://.godot/imported/004.png-f6d6b26d1238723bdaeff473c3cb34ad.ctex"]
+source_file="res://assets/enemies/fallen/captain/idle/004.png"
+dest_files=["res://.godot/imported/004.png-ad901bb3c5689dc9e0fe78cab787e380.ctex"]
 
 [params]
 

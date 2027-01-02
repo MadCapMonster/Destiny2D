@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://yvu236aeq5my"
-path="res://.godot/imported/003.png-c7b8048e98a436ab278a7e0e248d26b4.ctex"
+path="res://.godot/imported/003.png-4590d6d0212c42973834ffcc0399a580.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/processed/enemies/cabal/centurion/idle/003.png"
-dest_files=["res://.godot/imported/003.png-c7b8048e98a436ab278a7e0e248d26b4.ctex"]
+source_file="res://assets/enemies/cabal/centurion/idle/003.png"
+dest_files=["res://.godot/imported/003.png-4590d6d0212c42973834ffcc0399a580.ctex"]
 
 [params]
 

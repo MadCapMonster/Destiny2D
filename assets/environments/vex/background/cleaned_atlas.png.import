@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://c3edswmmjy4yy"
-path="res://.godot/imported/cleaned_atlas.png-376f66a78b90a39738b1d987e2b69372.ctex"
+path="res://.godot/imported/cleaned_atlas.png-2143aecad460a5014d6e83e8abd7d4ca.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/processed/environments/vex/background/cleaned_atlas.png"
-dest_files=["res://.godot/imported/cleaned_atlas.png-376f66a78b90a39738b1d987e2b69372.ctex"]
+source_file="res://assets/environments/vex/background/cleaned_atlas.png"
+dest_files=["res://.godot/imported/cleaned_atlas.png-2143aecad460a5014d6e83e8abd7d4ca.ctex"]
 
 [params]
 

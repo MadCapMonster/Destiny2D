@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://dbnf8lim4xea2"
-path="res://.godot/imported/006.png-fc5f3b176aae799c5584e4afc9e6562a.ctex"
+path="res://.godot/imported/006.png-beb5a74dd30cd992d7d9d14dfb4ff96f.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/processed/enemies/cabal/psion/run/006.png"
-dest_files=["res://.godot/imported/006.png-fc5f3b176aae799c5584e4afc9e6562a.ctex"]
+source_file="res://assets/enemies/cabal/psion/run/006.png"
+dest_files=["res://.godot/imported/006.png-beb5a74dd30cd992d7d9d14dfb4ff96f.ctex"]
 
 [params]
 

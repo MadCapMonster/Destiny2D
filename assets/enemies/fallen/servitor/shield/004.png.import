@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://c0cgdbmmgqgnl"
-path="res://.godot/imported/004.png-b3db81565b4ac741be9c162ec0a69c56.ctex"
+path="res://.godot/imported/004.png-3f5e3be595d41fe6f28a25c104b6e07f.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/processed/enemies/fallen/servitor/shield/004.png"
-dest_files=["res://.godot/imported/004.png-b3db81565b4ac741be9c162ec0a69c56.ctex"]
+source_file="res://assets/enemies/fallen/servitor/shield/004.png"
+dest_files=["res://.godot/imported/004.png-3f5e3be595d41fe6f28a25c104b6e07f.ctex"]
 
 [params]
 

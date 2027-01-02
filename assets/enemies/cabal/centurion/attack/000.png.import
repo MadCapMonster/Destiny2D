@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://dxv6i0ytd3pc4"
-path="res://.godot/imported/000.png-b8e612ba5f52ef74e573eca339002bd8.ctex"
+path="res://.godot/imported/000.png-b888e1799d97c382809daea867722b18.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/processed/enemies/cabal/centurion/attack/000.png"
-dest_files=["res://.godot/imported/000.png-b8e612ba5f52ef74e573eca339002bd8.ctex"]
+source_file="res://assets/enemies/cabal/centurion/attack/000.png"
+dest_files=["res://.godot/imported/000.png-b888e1799d97c382809daea867722b18.ctex"]
 
 [params]
 

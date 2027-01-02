@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://olxgv3elrpiy"
-path="res://.godot/imported/007.png-86f595c43ff94fd013f4d12c6e5a8ab5.ctex"
+path="res://.godot/imported/007.png-e55cc72cf27e414282d37923d41836ee.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/processed/enemies/vex/goblin/aim/007.png"
-dest_files=["res://.godot/imported/007.png-86f595c43ff94fd013f4d12c6e5a8ab5.ctex"]
+source_file="res://assets/enemies/vex/goblin/aim/007.png"
+dest_files=["res://.godot/imported/007.png-e55cc72cf27e414282d37923d41836ee.ctex"]
 
 [params]
 

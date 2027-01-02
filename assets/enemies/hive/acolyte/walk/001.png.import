@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://d0p24644y7d1s"
-path="res://.godot/imported/001.png-74e18cd20c5b04be49c878abc55e00ff.ctex"
+path="res://.godot/imported/001.png-0e22e6d0e60575cb317afb0e1838de15.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/processed/enemies/hive/acolyte/walk/001.png"
-dest_files=["res://.godot/imported/001.png-74e18cd20c5b04be49c878abc55e00ff.ctex"]
+source_file="res://assets/enemies/hive/acolyte/walk/001.png"
+dest_files=["res://.godot/imported/001.png-0e22e6d0e60575cb317afb0e1838de15.ctex"]
 
 [params]
 

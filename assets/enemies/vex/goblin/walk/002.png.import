@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://bfcq5ph8mff0w"
-path="res://.godot/imported/002.png-03cd642e975240933e3f085d07ef4d1d.ctex"
+path="res://.godot/imported/002.png-d3872a1a5992a1e9f97f08cb9c31ca50.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/processed/enemies/vex/goblin/walk/002.png"
-dest_files=["res://.godot/imported/002.png-03cd642e975240933e3f085d07ef4d1d.ctex"]
+source_file="res://assets/enemies/vex/goblin/walk/002.png"
+dest_files=["res://.godot/imported/002.png-d3872a1a5992a1e9f97f08cb9c31ca50.ctex"]
 
 [params]
 

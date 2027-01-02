@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://bpdlpa03obd57"
-path="res://.godot/imported/003.png-31bbd654544e0ee5706af11c32ec5b42.ctex"
+path="res://.godot/imported/003.png-9d2a25c05aca3718af0652b0a5d7b202.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/processed/enemies/vex/hobgoblin/idle/003.png"
-dest_files=["res://.godot/imported/003.png-31bbd654544e0ee5706af11c32ec5b42.ctex"]
+source_file="res://assets/enemies/vex/hobgoblin/idle/003.png"
+dest_files=["res://.godot/imported/003.png-9d2a25c05aca3718af0652b0a5d7b202.ctex"]
 
 [params]
 

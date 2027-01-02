@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://21o08shfo5yk"
-path="res://.godot/imported/00.png-adc5b42c453fc103a3b7d7ec194d4eba.ctex"
+path="res://.godot/imported/00.png-ce5ea1300a018cdee4c5ee82e8bbabe6.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/processed/bosses/cabal/primary_attack/00.png"
-dest_files=["res://.godot/imported/00.png-adc5b42c453fc103a3b7d7ec194d4eba.ctex"]
+source_file="res://assets/enemies/bosses/cabal/primary_attack/00.png"
+dest_files=["res://.godot/imported/00.png-ce5ea1300a018cdee4c5ee82e8bbabe6.ctex"]
 
 [params]
 

@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://bd37xcxhgt5by"
-path="res://.godot/imported/006.png-7f6102214cce69bc1e2445923afc157b.ctex"
+path="res://.godot/imported/006.png-c1e7f751dcf7127b2fb769cfd52246e5.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/processed/enemies/hive/wizard/run/006.png"
-dest_files=["res://.godot/imported/006.png-7f6102214cce69bc1e2445923afc157b.ctex"]
+source_file="res://assets/enemies/hive/wizard/run/006.png"
+dest_files=["res://.godot/imported/006.png-c1e7f751dcf7127b2fb769cfd52246e5.ctex"]
 
 [params]
 

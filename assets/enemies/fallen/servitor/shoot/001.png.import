@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://cdhqtlvbbfunu"
-path="res://.godot/imported/001.png-46008c2a21b38037551887500a147fd5.ctex"
+path="res://.godot/imported/001.png-dc0825d6ae22260bde203b222701d70d.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/processed/enemies/fallen/servitor/shoot/001.png"
-dest_files=["res://.godot/imported/001.png-46008c2a21b38037551887500a147fd5.ctex"]
+source_file="res://assets/enemies/fallen/servitor/shoot/001.png"
+dest_files=["res://.godot/imported/001.png-dc0825d6ae22260bde203b222701d70d.ctex"]
 
 [params]
 

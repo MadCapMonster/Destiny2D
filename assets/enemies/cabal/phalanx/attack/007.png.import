@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://bl0q0wte0w0te"
-path="res://.godot/imported/007.png-3f21520392a04fe69630ebc429f8a18d.ctex"
+path="res://.godot/imported/007.png-3f7c5f30b08a28ff6aa5ef9c5d47cb34.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/processed/enemies/cabal/phalanx/attack/007.png"
-dest_files=["res://.godot/imported/007.png-3f21520392a04fe69630ebc429f8a18d.ctex"]
+source_file="res://assets/enemies/cabal/phalanx/attack/007.png"
+dest_files=["res://.godot/imported/007.png-3f7c5f30b08a28ff6aa5ef9c5d47cb34.ctex"]
 
 [params]
 

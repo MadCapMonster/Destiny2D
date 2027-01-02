@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://v3h7uqylwmtv"
-path="res://.godot/imported/002.png-7533603ea95533363f528e555d273a8a.ctex"
+path="res://.godot/imported/002.png-67d9ba6ac90212e7486a5e76bd2f3e18.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/processed/enemies/taken/thrall/death/002.png"
-dest_files=["res://.godot/imported/002.png-7533603ea95533363f528e555d273a8a.ctex"]
+source_file="res://assets/enemies/taken/thrall/death/002.png"
+dest_files=["res://.godot/imported/002.png-67d9ba6ac90212e7486a5e76bd2f3e18.ctex"]
 
 [params]
 

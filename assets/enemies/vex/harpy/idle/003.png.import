@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://bgrjfslw04myy"
-path="res://.godot/imported/003.png-a6561de9fc9d5ef0014fc0a1e857706e.ctex"
+path="res://.godot/imported/003.png-2a151931b023ead0d255ac2e90aa0ce0.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/processed/enemies/vex/harpy/idle/003.png"
-dest_files=["res://.godot/imported/003.png-a6561de9fc9d5ef0014fc0a1e857706e.ctex"]
+source_file="res://assets/enemies/vex/harpy/idle/003.png"
+dest_files=["res://.godot/imported/003.png-2a151931b023ead0d255ac2e90aa0ce0.ctex"]
 
 [params]
 

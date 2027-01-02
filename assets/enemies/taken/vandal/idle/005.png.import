@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://dq7ykmlge4d5c"
-path="res://.godot/imported/005.png-a4980a6c80ddd509ad1e6239b48e457e.ctex"
+path="res://.godot/imported/005.png-79db3d05107ba3c9e17cd2ec3b99a828.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/processed/enemies/taken/vandal/idle/005.png"
-dest_files=["res://.godot/imported/005.png-a4980a6c80ddd509ad1e6239b48e457e.ctex"]
+source_file="res://assets/enemies/taken/vandal/idle/005.png"
+dest_files=["res://.godot/imported/005.png-79db3d05107ba3c9e17cd2ec3b99a828.ctex"]
 
 [params]
 

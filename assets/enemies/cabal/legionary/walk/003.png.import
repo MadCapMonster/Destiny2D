@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://c3nve6wamrad3"
-path="res://.godot/imported/003.png-90ecad98b7d11a7ac4fe733725b4201b.ctex"
+path="res://.godot/imported/003.png-74760c19fa3cb0fd17a559af4c9e28cd.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/processed/enemies/cabal/legionary/walk/003.png"
-dest_files=["res://.godot/imported/003.png-90ecad98b7d11a7ac4fe733725b4201b.ctex"]
+source_file="res://assets/enemies/cabal/legionary/walk/003.png"
+dest_files=["res://.godot/imported/003.png-74760c19fa3cb0fd17a559af4c9e28cd.ctex"]
 
 [params]
 

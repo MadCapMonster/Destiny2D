@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://3gf5w7jdnl3w"
-path="res://.godot/imported/005.png-a8aebc17858cfea5f6c6ce7095e28653.ctex"
+path="res://.godot/imported/005.png-a09e615a8544009c651a969b40eca4c8.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/processed/enemies/cabal/psion/idle/005.png"
-dest_files=["res://.godot/imported/005.png-a8aebc17858cfea5f6c6ce7095e28653.ctex"]
+source_file="res://assets/enemies/cabal/psion/idle/005.png"
+dest_files=["res://.godot/imported/005.png-a09e615a8544009c651a969b40eca4c8.ctex"]
 
 [params]
 

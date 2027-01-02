@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://djjtgmxg63wde"
-path="res://.godot/imported/003.png-8ce5d5145c2416441d47d78cda4cba7d.ctex"
+path="res://.godot/imported/003.png-9c94fd746e14aecbfb4b31d13146355a.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/processed/enemies/cabal/colossus/aim/003.png"
-dest_files=["res://.godot/imported/003.png-8ce5d5145c2416441d47d78cda4cba7d.ctex"]
+source_file="res://assets/enemies/cabal/colossus/aim/003.png"
+dest_files=["res://.godot/imported/003.png-9c94fd746e14aecbfb4b31d13146355a.ctex"]
 
 [params]
 

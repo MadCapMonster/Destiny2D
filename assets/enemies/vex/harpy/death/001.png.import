@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://b8t3umt1eg5aq"
-path="res://.godot/imported/001.png-b1da07ef916b32b1198c484954c2c2d4.ctex"
+path="res://.godot/imported/001.png-dd9973acdc1001596872650405d5e5ea.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/processed/enemies/vex/harpy/death/001.png"
-dest_files=["res://.godot/imported/001.png-b1da07ef916b32b1198c484954c2c2d4.ctex"]
+source_file="res://assets/enemies/vex/harpy/death/001.png"
+dest_files=["res://.godot/imported/001.png-dd9973acdc1001596872650405d5e5ea.ctex"]
 
 [params]
 

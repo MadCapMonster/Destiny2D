@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://cgx614kp6h1ja"
-path="res://.godot/imported/review_boxes.png-ab2d5685960d6665cfe2f0340df4f1d1.ctex"
+path="res://.godot/imported/review_boxes.png-8b89de382d6b0fdff9c56ccd15fdc07d.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/processed/environments/hive/environment_atlas_concept/review_boxes.png"
-dest_files=["res://.godot/imported/review_boxes.png-ab2d5685960d6665cfe2f0340df4f1d1.ctex"]
+source_file="res://assets/environments/hive/environment_atlas_concept/review_boxes.png"
+dest_files=["res://.godot/imported/review_boxes.png-8b89de382d6b0fdff9c56ccd15fdc07d.ctex"]
 
 [params]
 

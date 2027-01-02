@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://dvuycoba0cd2b"
-path="res://.godot/imported/001.png-d9dfe5f6bead0512dba4f1d30c1d162e.ctex"
+path="res://.godot/imported/001.png-afba95304ed26e47c5f72bd96335bf6f.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/processed/enemies/cabal/centurion/walk/001.png"
-dest_files=["res://.godot/imported/001.png-d9dfe5f6bead0512dba4f1d30c1d162e.ctex"]
+source_file="res://assets/enemies/cabal/centurion/walk/001.png"
+dest_files=["res://.godot/imported/001.png-afba95304ed26e47c5f72bd96335bf6f.ctex"]
 
 [params]
 

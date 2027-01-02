@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://dti8sdhebbelj"
-path="res://.godot/imported/004.png-2962e83aac5205cbad2f7d866e27e223.ctex"
+path="res://.godot/imported/004.png-0ce478f3f59fdc808851fadb0995e8f4.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/processed/enemies/cabal/legionary/death/004.png"
-dest_files=["res://.godot/imported/004.png-2962e83aac5205cbad2f7d866e27e223.ctex"]
+source_file="res://assets/enemies/cabal/legionary/death/004.png"
+dest_files=["res://.godot/imported/004.png-0ce478f3f59fdc808851fadb0995e8f4.ctex"]
 
 [params]
 

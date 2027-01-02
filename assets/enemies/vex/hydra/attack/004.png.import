@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://b4vsi326vt0uk"
-path="res://.godot/imported/004.png-54ad1beffde2bf12d6b96e1c31b88540.ctex"
+path="res://.godot/imported/004.png-55fd2ce9ae59effc9ace1ed2fc1af9be.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/processed/enemies/vex/hydra/attack/004.png"
-dest_files=["res://.godot/imported/004.png-54ad1beffde2bf12d6b96e1c31b88540.ctex"]
+source_file="res://assets/enemies/vex/hydra/attack/004.png"
+dest_files=["res://.godot/imported/004.png-55fd2ce9ae59effc9ace1ed2fc1af9be.ctex"]
 
 [params]
 

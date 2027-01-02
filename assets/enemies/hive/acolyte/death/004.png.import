@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://bmm7tff6m5tmn"
-path="res://.godot/imported/004.png-890a80055e9c0f85c9cf190a67106c93.ctex"
+path="res://.godot/imported/004.png-2e43c69c2687f71a7ced74111e5e40ce.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/processed/enemies/hive/acolyte/death/004.png"
-dest_files=["res://.godot/imported/004.png-890a80055e9c0f85c9cf190a67106c93.ctex"]
+source_file="res://assets/enemies/hive/acolyte/death/004.png"
+dest_files=["res://.godot/imported/004.png-2e43c69c2687f71a7ced74111e5e40ce.ctex"]
 
 [params]
 

@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://cd75qs3niljoi"
-path="res://.godot/imported/007.png-5125116754d3f22f7d441ff4431f213f.ctex"
+path="res://.godot/imported/007.png-06c62ab84132e099a7a5d9f65e321797.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/processed/enemies/taken/vandal/aim/007.png"
-dest_files=["res://.godot/imported/007.png-5125116754d3f22f7d441ff4431f213f.ctex"]
+source_file="res://assets/enemies/taken/vandal/aim/007.png"
+dest_files=["res://.godot/imported/007.png-06c62ab84132e099a7a5d9f65e321797.ctex"]
 
 [params]
 

@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://dt5onydl8uuws"
-path="res://.godot/imported/001.png-20b218e9a63cd8e1f97235e04da9032f.ctex"
+path="res://.godot/imported/001.png-2d874bd6793c8c63d0b7378b25e047ec.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/processed/enemies/taken/wizard/walk/001.png"
-dest_files=["res://.godot/imported/001.png-20b218e9a63cd8e1f97235e04da9032f.ctex"]
+source_file="res://assets/enemies/taken/wizard/walk/001.png"
+dest_files=["res://.godot/imported/001.png-2d874bd6793c8c63d0b7378b25e047ec.ctex"]
 
 [params]
 

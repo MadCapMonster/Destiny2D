@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://c8gw7suc3w4qn"
-path="res://.godot/imported/02.png-0911e2016eaf76af177c54ad1f3f9b59.ctex"
+path="res://.godot/imported/02.png-19950217c2c11764f8035b5df43d17a4.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/processed/bosses/cabal/special_attack/02.png"
-dest_files=["res://.godot/imported/02.png-0911e2016eaf76af177c54ad1f3f9b59.ctex"]
+source_file="res://assets/enemies/bosses/cabal/special_attack/02.png"
+dest_files=["res://.godot/imported/02.png-19950217c2c11764f8035b5df43d17a4.ctex"]
 
 [params]
 

@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://c85483ou0wlcf"
-path="res://.godot/imported/review_grid.png-8cb9cec01f2ca701cd1328963641719f.ctex"
+path="res://.godot/imported/review_grid.png-edf45346aac1db199cd984b97dc209bc.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/processed/bosses/hive/review_grid.png"
-dest_files=["res://.godot/imported/review_grid.png-8cb9cec01f2ca701cd1328963641719f.ctex"]
+source_file="res://assets/enemies/bosses/hive/review_grid.png"
+dest_files=["res://.godot/imported/review_grid.png-edf45346aac1db199cd984b97dc209bc.ctex"]
 
 [params]
 

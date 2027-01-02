@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://cdqamcj7k4y23"
-path="res://.godot/imported/review_boxes.png-03cdcbbe436746a0c02f5c442981e022.ctex"
+path="res://.godot/imported/review_boxes.png-309e37bcb92f625ad256600a546ae4e8.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/processed/environments/taken/background/review_boxes.png"
-dest_files=["res://.godot/imported/review_boxes.png-03cdcbbe436746a0c02f5c442981e022.ctex"]
+source_file="res://assets/environments/taken/background/review_boxes.png"
+dest_files=["res://.godot/imported/review_boxes.png-309e37bcb92f625ad256600a546ae4e8.ctex"]
 
 [params]
 

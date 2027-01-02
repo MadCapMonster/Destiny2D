@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://cmlcdkef284hy"
-path="res://.godot/imported/02.png-a3d6bbaa8ad8145471210d29ec79af1a.ctex"
+path="res://.godot/imported/02.png-8337ee6ca10fc82ff4b47881fc0c3122.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/processed/bosses/fallen/hit/02.png"
-dest_files=["res://.godot/imported/02.png-a3d6bbaa8ad8145471210d29ec79af1a.ctex"]
+source_file="res://assets/enemies/bosses/fallen/hit/02.png"
+dest_files=["res://.godot/imported/02.png-8337ee6ca10fc82ff4b47881fc0c3122.ctex"]
 
 [params]
 

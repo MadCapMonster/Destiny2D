@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://dqgv3cshixwyo"
-path="res://.godot/imported/review_boxes.png-9ecd2bc8bdb3cd9111f9da7b29915243.ctex"
+path="res://.godot/imported/review_boxes.png-fd78ab77f6f374d422ded8bc8857f03d.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/processed/environments/fallen/props_concept_atlas/review_boxes.png"
-dest_files=["res://.godot/imported/review_boxes.png-9ecd2bc8bdb3cd9111f9da7b29915243.ctex"]
+source_file="res://assets/environments/fallen/props_concept_atlas/review_boxes.png"
+dest_files=["res://.godot/imported/review_boxes.png-fd78ab77f6f374d422ded8bc8857f03d.ctex"]
 
 [params]
 

@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://nf20f3aws6rd"
-path="res://.godot/imported/004.png-165513faca5307ae80b3f0840f84bc31.ctex"
+path="res://.godot/imported/004.png-2f53c1ee6c5699b09f6dc6abf90009d0.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/processed/enemies/hive/wizard/attack/004.png"
-dest_files=["res://.godot/imported/004.png-165513faca5307ae80b3f0840f84bc31.ctex"]
+source_file="res://assets/enemies/hive/wizard/attack/004.png"
+dest_files=["res://.godot/imported/004.png-2f53c1ee6c5699b09f6dc6abf90009d0.ctex"]
 
 [params]
 

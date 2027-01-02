@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://bio3wakkvu4gy"
-path="res://.godot/imported/004.png-fb2714722e727fb0ec3db7bfd9f34142.ctex"
+path="res://.godot/imported/004.png-df5be7fb17125589c5534912a7ac3551.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/processed/enemies/fallen/captain/melee/004.png"
-dest_files=["res://.godot/imported/004.png-fb2714722e727fb0ec3db7bfd9f34142.ctex"]
+source_file="res://assets/enemies/fallen/captain/melee/004.png"
+dest_files=["res://.godot/imported/004.png-df5be7fb17125589c5534912a7ac3551.ctex"]
 
 [params]
 

@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://c2ft3doitwp2o"
-path="res://.godot/imported/002.png-3e2a86f39fdd98971ef6f8412f2110a3.ctex"
+path="res://.godot/imported/002.png-d8748c9d6ba85b29d5a9a4345441d0e5.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/processed/enemies/taken/knight/attack/002.png"
-dest_files=["res://.godot/imported/002.png-3e2a86f39fdd98971ef6f8412f2110a3.ctex"]
+source_file="res://assets/enemies/taken/knight/attack/002.png"
+dest_files=["res://.godot/imported/002.png-d8748c9d6ba85b29d5a9a4345441d0e5.ctex"]
 
 [params]
 

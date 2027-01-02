@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://ceamrowx6sgjx"
-path="res://.godot/imported/007.png-ca3c9cf22b534c7848c3f0dc8ce9c910.ctex"
+path="res://.godot/imported/007.png-d9c3685c75f5d18fd4a5cd5e8b630b86.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/processed/enemies/fallen/captain/walk/007.png"
-dest_files=["res://.godot/imported/007.png-ca3c9cf22b534c7848c3f0dc8ce9c910.ctex"]
+source_file="res://assets/enemies/fallen/captain/walk/007.png"
+dest_files=["res://.godot/imported/007.png-d9c3685c75f5d18fd4a5cd5e8b630b86.ctex"]
 
 [params]
 

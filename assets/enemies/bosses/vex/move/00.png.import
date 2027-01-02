@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://bhoi5g67g1enj"
-path="res://.godot/imported/00.png-1cd42407aaa5d0fdb1afeabe395aa44e.ctex"
+path="res://.godot/imported/00.png-392bb42d84138ed64567af8a62ba05f3.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/processed/bosses/vex/move/00.png"
-dest_files=["res://.godot/imported/00.png-1cd42407aaa5d0fdb1afeabe395aa44e.ctex"]
+source_file="res://assets/enemies/bosses/vex/move/00.png"
+dest_files=["res://.godot/imported/00.png-392bb42d84138ed64567af8a62ba05f3.ctex"]
 
 [params]
 

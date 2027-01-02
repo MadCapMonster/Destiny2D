@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://bqnagtuigtija"
-path="res://.godot/imported/03.png-f2875055b13b0ea86b0ba1f67c41e512.ctex"
+path="res://.godot/imported/03.png-f2ae427f20f80d9a8be8ce3e1bc28476.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/processed/bosses/vex/special_attack/03.png"
-dest_files=["res://.godot/imported/03.png-f2875055b13b0ea86b0ba1f67c41e512.ctex"]
+source_file="res://assets/enemies/bosses/vex/special_attack/03.png"
+dest_files=["res://.godot/imported/03.png-f2ae427f20f80d9a8be8ce3e1bc28476.ctex"]
 
 [params]
 

@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://du5xeo3rchb5r"
-path="res://.godot/imported/object_028.png-05562561b5c019d60c8bdf8af41563a9.ctex"
+path="res://.godot/imported/object_028.png-114b28575f28db095a55d08f41ac57fa.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/processed/environments/fallen/terrain_concept_atlas/object_028.png"
-dest_files=["res://.godot/imported/object_028.png-05562561b5c019d60c8bdf8af41563a9.ctex"]
+source_file="res://assets/environments/fallen/terrain_concept_atlas/object_028.png"
+dest_files=["res://.godot/imported/object_028.png-114b28575f28db095a55d08f41ac57fa.ctex"]
 
 [params]
 

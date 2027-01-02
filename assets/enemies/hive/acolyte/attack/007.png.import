@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://veos52t7cpwd"
-path="res://.godot/imported/007.png-055ddd220b055e496e8ae61547863aa5.ctex"
+path="res://.godot/imported/007.png-18c245f6eb41d11d57057b11dbab5669.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/processed/enemies/hive/acolyte/attack/007.png"
-dest_files=["res://.godot/imported/007.png-055ddd220b055e496e8ae61547863aa5.ctex"]
+source_file="res://assets/enemies/hive/acolyte/attack/007.png"
+dest_files=["res://.godot/imported/007.png-18c245f6eb41d11d57057b11dbab5669.ctex"]
 
 [params]
 

@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://f500p0qe3a74"
-path="res://.godot/imported/vandal_review.png-60e359939f47478c906dc67211c4c19d.ctex"
+path="res://.godot/imported/vandal_review.png-a2c3de29c0b241f5354acac38f0f5e3d.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/processed/enemies/fallen/review/vandal_review.png"
-dest_files=["res://.godot/imported/vandal_review.png-60e359939f47478c906dc67211c4c19d.ctex"]
+source_file="res://assets/enemies/fallen/review/vandal_review.png"
+dest_files=["res://.godot/imported/vandal_review.png-a2c3de29c0b241f5354acac38f0f5e3d.ctex"]
 
 [params]
 

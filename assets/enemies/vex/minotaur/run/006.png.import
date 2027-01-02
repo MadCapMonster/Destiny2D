@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://do1s8vcdd5tmt"
-path="res://.godot/imported/006.png-f6d44e8b1d9bb9aa36dc6eeaf2122c5b.ctex"
+path="res://.godot/imported/006.png-c4a4fb81f7fa5441195ee7706634dc5a.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/processed/enemies/vex/minotaur/run/006.png"
-dest_files=["res://.godot/imported/006.png-f6d44e8b1d9bb9aa36dc6eeaf2122c5b.ctex"]
+source_file="res://assets/enemies/vex/minotaur/run/006.png"
+dest_files=["res://.godot/imported/006.png-c4a4fb81f7fa5441195ee7706634dc5a.ctex"]
 
 [params]
 
